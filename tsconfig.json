@@ -42,6 +42,11 @@
     "resources/js/stimulus/application.ts",
     "resources/js/stimulus/controllers/activity_controller.ts",
     "test/javascript/setup.ts",
-    "test/javascript/status_badge.test.tsx"
+    "test/javascript/status_badge.test.tsx",
+    "test/javascript/vehicles_index.test.tsx",
+    "test/javascript/dashboard_show.test.tsx",
+    "test/javascript/lots_index.test.tsx",
+    "test/javascript/vehicle_form.test.tsx",
+    "test/javascript/ticket_parts.test.tsx"
   ]
 }
