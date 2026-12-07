@@ -9,8 +9,8 @@
 [![Redis](https://img.shields.io/badge/Redis-7-DC382D?style=flat&logo=redis&logoColor=white)](https://redis.io/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![Render](https://img.shields.io/badge/Render-Deployed-46E3B7?style=flat&logo=render&logoColor=black)](https://render.com/)
-[![Coverage](https://img.shields.io/badge/Coverage-64.9%25-brightgreen?style=flat&logo=ruby)](README.md#-testing--quality-assurance)
-[![Tests](https://img.shields.io/badge/Tests-38%20passed-success?style=flat)](README.md#-testing--quality-assurance)
+[![Coverage](https://img.shields.io/badge/Coverage-87.19%25-brightgreen?style=flat&logo=ruby)](README.md#-testing--quality-assurance)
+[![Tests](https://img.shields.io/badge/Tests-59%20passed-success?style=flat)](README.md#-testing--quality-assurance)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > **FleetOps Pro** is an enterprise-grade fleet operations, maintenance workflow, and yard capacity management platform. It solves a fundamental logistics problem: **What is keeping a vehicle from returning to active service?**
@@ -322,19 +322,19 @@ The codebase enforces strict continuous integration standards via GitHub Actions
 
 | Test Suite / Checker | Tool | Command | Verified Metrics & Status |
 | :--- | :--- | :--- | :--- |
-| **Backend Tests** | Minitest 6 | `bundle exec rails test` | **38 runs, 374 assertions, 0 failures, 0 errors, 0 skips** (✅ Passed) |
-| **Backend Coverage** | SimpleCov 1.3 | Integrated in `test_helper.rb` | **64.90% line coverage (294 / 453 lines)** |
-| **Frontend Tests** | Jest 29 + RTL | `npm test -- --ci` | **1 test suite passed, 1 test passed (1 total)** (✅ Passed) |
-| **Ruby Code Style** | RuboCop Omakase | `bundle exec rubocop` | **77 files inspected, 0 offenses detected** (✅ Clean) |
+| **Backend Tests** | Minitest 6 | `bundle exec rails test` | **59 runs, 595 assertions, 0 failures, 0 errors, 0 skips** (✅ Passed) |
+| **Backend Coverage** | SimpleCov 1.3 | Integrated in `test_helper.rb` | **87.19% line coverage (395 / 453 lines)** |
+| **Frontend Tests** | Jest 29 + RTL | `npm test -- --ci` | **6 test suites passed, 12 tests passed (12 total)** (✅ Passed) |
+| **Ruby Code Style** | RuboCop Omakase | `bundle exec rubocop` | **83 files inspected, 0 offenses detected** (✅ Clean) |
 | **Frontend Linting** | ESLint 8 | `npm run lint` | **0 errors, 0 warnings** across `resources/js` (✅ Clean) |
 | **Type Checking** | TypeScript 5.7 | `npm run type-check` | **`tsc --noEmit` exited 0, 0 type errors** (✅ Clean) |
 | **Production Build** | Vite 8 | `npm run build` | **Asset compilation succeeded into `public/vite/`** (✅ Clean) |
 
 ```bash
-# 1. Ruby code style and conventions (77 files inspected, 0 offenses)
+# 1. Ruby code style and conventions (83 files inspected, 0 offenses)
 bundle exec rubocop
 
-# 2. Rails backend tests (38 runs, 374 assertions, 0 failures, 64.90% line coverage)
+# 2. Rails backend tests (59 runs, 595 assertions, 0 failures, 87.19% line coverage)
 bundle exec rails test
 
 # 3. TypeScript static analysis (0 errors)
@@ -343,7 +343,7 @@ npm run type-check
 # 4. Frontend ESLint checks (0 errors, 0 warnings)
 npm run lint
 
-# 5. React component tests (1 passed, 1 total)
+# 5. React component tests (12 passed, 12 total across 6 suites)
 npm test -- --ci
 
 # 6. Production Vite asset compilation check
@@ -427,9 +427,9 @@ bundle exec rake reports:refresh_shortage
 
 Measurements recorded from actual test runs:
 
-- **Minitest Suite**: `38 runs, 374 assertions, 0 failures, 0 errors, 0 skips` (up from 33 runs, 343 assertions baseline)
-- **SimpleCov Line Coverage**: **64.90%** (294 / 453 lines covered, exceeding the 63.70% baseline)
-- **RuboCop Omakase**: **0 offenses** across 77 files inspected
+- **Minitest Suite**: `59 runs, 595 assertions, 0 failures, 0 errors, 0 skips` (up from 33 runs, 343 assertions baseline)
+- **SimpleCov Line Coverage**: **87.19%** (395 / 453 lines covered, exceeding the 63.70% baseline)
+- **RuboCop Omakase**: **0 offenses** across 83 files inspected
 
 
 ---

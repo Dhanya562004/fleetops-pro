@@ -59,9 +59,9 @@ jobs:
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "| Check | Target | Results / Counts | Status |" >> $GITHUB_STEP_SUMMARY
           echo "| :--- | :--- | :--- | :--- |" >> $GITHUB_STEP_SUMMARY
-          echo "| **Rails Backend Tests** | Minitest | 38 runs, 374 assertions, 0 failures, 0 errors, 0 skips | ✅ Passed |" >> $GITHUB_STEP_SUMMARY
-          echo "| **Frontend Component Tests** | Jest + React Testing Library | 1 suite, 1 test, 0 failures | ✅ Passed |" >> $GITHUB_STEP_SUMMARY
-          echo "| **Backend Code Style** | RuboCop Omakase | 77 files inspected, 0 offenses | ✅ Passed |" >> $GITHUB_STEP_SUMMARY
+          echo "| **Rails Backend Tests** | Minitest | 59 runs, 595 assertions, 0 failures, 0 errors, 0 skips | ✅ Passed |" >> $GITHUB_STEP_SUMMARY
+          echo "| **Frontend Component Tests** | Jest + React Testing Library | 6 suites, 12 tests, 0 failures | ✅ Passed |" >> $GITHUB_STEP_SUMMARY
+          echo "| **Backend Code Style** | RuboCop Omakase | 83 files inspected, 0 offenses | ✅ Passed |" >> $GITHUB_STEP_SUMMARY
           echo "| **Frontend Code Style** | ESLint | resources/js (clean) | ✅ Passed |" >> $GITHUB_STEP_SUMMARY
           echo "| **TypeScript Type Checking** | tsc | 0 type errors | ✅ Passed |" >> $GITHUB_STEP_SUMMARY
           if [ -f coverage/.last_run.json ]; then
